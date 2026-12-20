@@ -42,6 +42,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </style>
 <style id="batch8-visual-fit">@media(max-width:600px){main #body-dispatch{margin-inline:18px;max-inline-size:calc(100% - 36px);box-sizing:border-box}}</style>
 <style id="batch8-readback">@media(max-width:600px){main > .sec:has(+ #body-dispatch){padding-bottom:20px}main > #body-dispatch + .sec{padding-top:22px}}</style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.25rem,2.1vw,1.8rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -106,16 +111,18 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </div>
 </div></div>
 
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-c2" aria-labelledby="leadsmart-intake-c2-title">
 <h2 id="leadsmart-intake-c2-title">Commercial backflow testing and repair</h2>
 <p>Say if the business received a test notice, needs a failed assembly repaired or has a newly installed device ready for inspection. Share the location, assembly type if known and the listed deadline. Testing, repair and local submission or inspection can have separate requirements.</p>
 <p>Zurn and FEBCO are examples of backflow assembly brands. Share the name if known and whether this is periodic testing, a failed test or a repair call. The label does not establish the testing or filing requirements.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Want to talk through the plumbing problem?</strong><p class="body-dispatch-text">Tell us what is affected, when the problem started and the ZIP code for the job.</p></div><a class="body-dispatch-call" href="tel:+18134715608">Call (813) 471-5608</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div class="blogbody" style="max-width:none">
 <p>A backflow prevention device stops water from flowing backward into the municipal supply, which matters most on properties with irrigation systems, fire suppression lines, or certain commercial connections where cross-contamination risk is higher than a typical single-family home.</p><p>Many of these devices require annual testing to confirm they're functioning correctly, often a requirement from Town of Apex Water Resources or tied to a property's specific water service agreement.</p>
 <h2>Why Backflow Prevention Matters</h2>
